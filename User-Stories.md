@@ -10,14 +10,17 @@ Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDAD
 
 ## Tela de Cadastro
 
-Como usuário, gostaria de me cadastrar para acessar o sistema.
+* Como usuário, gostaria de me cadastrar para acessar o sistema.
 
 ## Tela de Login
 
-Como usuário já cadastrado, eu quero acessar o sistema para realizar minhas edições ou criar um Botão.
+* Como usuário já cadastrado, eu quero acessar o sistema para realizar minhas edições ou criar um Botão.
 
 ## Tela de criação
 
-Sendo um novo usuário, quero obter ajuda para entender melhor as funcionalidades do site.
-Sendo um usuário, quero criar um novo Botão, e assim, selecionar a forma e o tamanho desejado.
+* Sendo um novo usuário, quero obter ajuda para entender melhor as funcionalidades do site.
+* Sendo um usuário, quero criar um novo Botão, e assim, selecionar a forma e o tamanho desejado.
 
+## Tela de edição
+
+* Sendo um usuário estrangeiro, quero mudar o idioma do sistema para poder entender.
