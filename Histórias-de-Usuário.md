@@ -1,27 +1,17 @@
 ### Exemplos
 
-**Busca por clientes**
+Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDADE].
 
-Como um usuário, eu quero procurar por meus clientes pelos seus primeiros e últimos nomes.
-**Modificar agendas**
 
-Como um usuário não-administrativo, eu quero modificar minhas próprias agendas mas não as agendas dos outros usuários.
-**Executar testes**
+Ator – O proprietário da User Story. De forma simplista é o usuário, o interessado naquela funcionalidade. Mas é recomendado descrever de forma específica quem é o ator para ser mais fácil identificar o contexto da história dentro do sistema.
 
-Como um testador de aplicações móveis, eu quero testar meus casos de teste e relatar os resultados para meu gerenciamento.
-**Iniciar aplicação com última edição**
+Ação – É o que o ator quer fazer. Utilizando aquela ação ele espera alcançar seu objetivo dentro do sistema. 
 
-A aplicação começa trazendo o último documento com o qual o usuário estava trabalhando.
-Ou
-Como um usuário, eu quero iniciar uma aplicação com a última edição.
-**Fechar aplicação**
+Funcionalidade – É o que o ator espera que aconteça ao realizar a ação. Ou seja, é o resultado de executar a ação segundo a ótica do ator. Também pode ser visto como justificativa.
 
-Como um usuário fechando a aplicação, eu quero ser perguntato para salvar se eu tiver feito qualquer alteração em meus dados desde a última gravação.
-Ou
-Ao fechar a aplicação, o usuário é solicitado a salvar (quando QUALQUER COISA mudou nos dados desde a última gravação!).
-Ou
-Como um usuário fechando a aplicação, eu quero ser solicitado a salvar qualquer coisa que mudou desde a última gravação para que eu possa preservar um trabalho útil e descartar trabalho errôneo.
 
+#Tela de Cadastro
 
 # Tela de Login
+
 
