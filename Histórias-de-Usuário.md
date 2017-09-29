@@ -10,10 +10,10 @@ Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDAD
 
 ## Tela de Cadastro
 
-Como um Cliente eu gostaria de me cadastrar para acessar o sistema.
+Como usuário, gostaria de me cadastrar para acessar o sistema.
 
 ## Tela de Login
 
-Como um Cliente já cadastrado eu quero acessar o sistema para realizar minhas edições.
+Como usuário já cadastrado, eu quero acessar o sistema para realizar minhas edições ou criar um Botão.
 
 
