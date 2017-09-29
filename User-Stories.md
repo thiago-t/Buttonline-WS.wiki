@@ -16,4 +16,8 @@ Como usuário, gostaria de me cadastrar para acessar o sistema.
 
 Como usuário já cadastrado, eu quero acessar o sistema para realizar minhas edições ou criar um Botão.
 
+## Tela de criação
+
+Sendo um novo usuário, quero obter ajuda para entender melhor as funcionalidades do site.
+Sendo um usuário, quero criar um novo Botão, e assim, selecionar a forma e o tamanho desejado.
 
