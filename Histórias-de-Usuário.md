@@ -8,11 +8,11 @@ Funcionalidade – É o que o ator espera que aconteça ao realizar a ação. Ou
 
 Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDADE].****
 
-#Tela de Cadastro
+## Tela de Cadastro
 
 __Como um Cliente eu gostaria de me cadastrar para acessar o sistema.
 
-# Tela de Login
+## Tela de Login
 
 --Como um Cliente já cadastrado eu quero acessar o sistema para realizar minhas edições.
 
