@@ -21,7 +21,7 @@
 
 ### [002] - [Cadastro Inválido]:30/09/2017 às 17:25
 
-**Description:** Preencher o campo E-mail com dado inválido. É esperado que informe e-mail inválido e que cadastro não pode ser cadastrado.
+**Description:** Preencher o campo E-mail com dado inválido. É esperado que informe e-mail inválido  e cadastro não seja realizado.
 
 **Pre-conditions:** Inserir e-mail inválido.
 
