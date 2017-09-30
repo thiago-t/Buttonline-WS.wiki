@@ -19,13 +19,13 @@
 
 **Data required:** e-mail, senha, nome, profissão.
 
-### [002] - [Cadastro Inválido]:30/09/2017 às 17:25
+### [002] - [Cadastro Inválido]: 30/09/2017 às 17:25
 
 **Description:** Preencher o campo E-mail com dado inválido. É esperado que informe e-mail inválido  e cadastro não seja realizado.
 
 **Pre-conditions:** Inserir e-mail inválido.
 
-**Post-conditions**: Usuário não poderá concluir cadastro.
+**Post-conditions**: Informar "e-mail inválido" e o usuário não poderá concluir cadastro.
 
 **Data required:** e-mail inválido, senha, nome, profissão.
 
