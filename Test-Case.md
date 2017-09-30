@@ -30,7 +30,7 @@
 **Data required:** e-mail inválido, senha, nome, profissão.
 
 
-### [003] - [Login Válido]:30/09/2017 às 17:38
+### [003] - [Login Válido]: 30/09/2017 às 17:38
 
 **Description:** Preencher e-mail e senha cadastrado, ingressando no sistema.
 
@@ -41,7 +41,7 @@
 **Data required:** e-mail e senha cadastrados.
 
 
-### [004] - [Login Inválido]:30/09/2017 às 17:40
+### [004] - [Login Inválido]: 30/09/2017 às 17:40
 
 **Description:** Preencher e-mail cadastrado e senha incorreta, não permitindo o ingresso no sistema.
 
@@ -52,7 +52,7 @@
 **Data required:** e-mail cadastrado e senha incorreta.
 
 
-### [005] - [Função Ajuda]:30/09/2017 às 17:50
+### [005] - [Função Ajuda]: 30/09/2017 às 17:50
 
 **Description:** Após ingressar no sistema acionar a função ajuda, mostrando as instruções de utilização do sistema.  
 
