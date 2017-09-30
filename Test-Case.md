@@ -9,26 +9,57 @@
 **Data required:** [Identify the type of data required for this Test Case.]
 
 
-### [001] - [Cadastro Válido]:
+### [001] - [Cadastro Válido]: 30/09/2017 às 17:15
 
-**Description:** Preencher o Email, senha, nome e profissão corretamente, realizando um novo cadastro.
+**Description:** Preencher o E-mail, senha, nome e profissão corretamente, realizando um novo cadastro.
 
-**Pre-conditions:** Usuário deve possuir email válido.
+**Pre-conditions:** Usuário deve possuir e-mail válido.
 
 **Post-conditions**: Usuário deve ser capaz de logar no sistema.
 
-**Data required:** email, senha, nome, profissão.
+**Data required:** e-mail, senha, nome, profissão.
 
-### [002] - [Cadastro Inválido]:
+### [002] - [Cadastro Inválido]:30/09/2017 às 17:25
 
-**Description:** Preencher o campo Email com dado inválido. É esperado que informe email inválido e que cadastro não pode ser cadastrado.
+**Description:** Preencher o campo E-mail com dado inválido. É esperado que informe e-mail inválido e que cadastro não pode ser cadastrado.
 
-**Pre-conditions:** Inserir email inválido.
+**Pre-conditions:** Inserir e-mail inválido.
 
 **Post-conditions**: Usuário não poderá concluir cadastro.
 
-**Data required:** email inválido, senha, nome, profissão.
+**Data required:** e-mail inválido, senha, nome, profissão.
 
 
+### [003] - [Login Válido]:30/09/2017 às 17:38
+
+**Description:** Preencher e-mail e senha cadastrado, ingressando no sistema.
+
+**Pre-conditions:** Inserir e-mail e senha cadastrados.
+
+**Post-conditions**: Usuário ingressa no sistema.
+
+**Data required:** e-mail e senha cadastrados.
+
+
+### [004] - [Login inválido]:30/09/2017 às 17:40
+
+**Description:** Preencher e-mail cadastrado e senha incorreta, não permitindo o ingresso no sistema.
+
+**Pre-conditions:** Inserir e-mail cadastrado e senha incorreta.
+
+**Post-conditions**: Usuário não ingressa no sistema.
+
+**Data required:** e-mail cadastrado e senha incorreta.
+
+
+### [005] - [Função ajuda]:30/09/2017 às 17:40
+
+**Description:** Após ingressar no sistema acionar a função ajuda, mostrando as instruções de utilização do sistema.  
+
+**Pre-conditions:** Possuir a função ajuda.
+
+**Post-conditions**: Mostrar instruções de utilização do sistema.
+
+**Data required:** NA
 
  
