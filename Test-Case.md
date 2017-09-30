@@ -52,7 +52,7 @@
 **Data required:** e-mail cadastrado e senha incorreta.
 
 
-### [005] - [Função ajuda]:30/09/2017 às 17:40
+### [005] - [Função ajuda]:30/09/2017 às 17:50
 
 **Description:** Após ingressar no sistema acionar a função ajuda, mostrando as instruções de utilização do sistema.  
 
