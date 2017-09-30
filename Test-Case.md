@@ -11,10 +11,24 @@
 
 ### [001] - [Cadastro Válido]:
 
-**Description:** Preencher o Email, senha, nome e profissão corretamente, realizando um novo cadastro
+**Description:** Preencher o Email, senha, nome e profissão corretamente, realizando um novo cadastro.
 
-**Pre-conditions:** [List conditions that must be true before this Test Case can start.]
+**Pre-conditions:** Usuário deve possuir email válido.
 
-**Post-conditions**: [List conditions that should be true when this Test Case ends.]
+**Post-conditions**: Usuário deve ser capaz de logar no sistema.
 
-**Data required:** [Identify the type of data required for this Test Case.]
+**Data required:** email, senha, nome, profissão.
+
+### [002] - [Cadastro Inválido]:
+
+**Description:** Preencher o campo Email com dado inválido. É esperado que informe email inválido e que cadastro não pode ser cadastrado.
+
+**Pre-conditions:** Inserir email inválido.
+
+**Post-conditions**: Usuário não poderá concluir cadastro.
+
+**Data required:** email inválido, senha, nome, profissão.
+
+
+
+ 
