@@ -23,4 +23,4 @@ Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDAD
 
 ## Tela de edição
 
-* Sendo um usuário estrangeiro, quero mudar o idioma do sistema para poder entender.
+* Sendo um usuário estrangeiro, quero mudar o idioma do sistema para a minha linguagem.
