@@ -2,7 +2,7 @@
 
 **Descrição:** Na sprint 1 foi observado pela equipe que precisamos criar todas as tarefas que serão incluídas na próxima sprint antes dela estar em execução, realizar uma sprint planning com mais atenção.
 
-**Positivos: **
+**Positivos:**
 * Cumprimos o prazo da sprint
 
 **Negativo:** 
