@@ -60,6 +60,6 @@
 
 **Post-conditions**: Mostrar instruções de utilização do sistema.
 
-**Data required:** NA
+**Data required:** e-mail e senha cadastrados
 
  
