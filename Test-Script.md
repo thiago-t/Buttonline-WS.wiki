@@ -43,6 +43,6 @@
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Preencher o campo email com "brian.roller@hotmail.com",| |
+| 1. Preencher o campo e-mail com "brian.roller@hotmail.com",| |
 | 2. Preencher o campo senha com "321".| |
 | 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
