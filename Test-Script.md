@@ -14,8 +14,49 @@
 | 2. Descrição da ação executada como passo 2 do teste. | 2. Descrição da verificação para saída esperada do sistema após a execução do procedimento 2. |
 ***
 
+## [TC001_00] – Cadastro Válido 04/10/2017 às 00:13
 
-## [TC003] – Login Válido
+### Dados
+| |  |
+| --- |--- |
+| **Descrição** | Realizar o cadastro de um usuário com o objetivo de possuir acesso sistema.|
+| **Pré-condições** | Preencher os campos e-mail, senha, nome e profissão com dados corretos. |
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "teste@s2b.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirme a senha com o valor "123"| |
+| 4. Preencher o campo nome com o valor "Thiago"| |
+| 5. Preencher o campo profissão com o valor "Tester"| |
+| 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "Seu cadastro foi efetuado com sucesso."|
+| 7. Pressionar o botão "OK"| 7. O usuário ingressa no sistema e recebe a mensagem "Olá Thiago".|
+***
+
+## [TC002_00] – Cadastro Inválido 04/10/2017 às 00:38
+
+### Dados
+| |  |
+| --- |--- |
+| **Descrição** | Realizar um cadastro com e-mail incorreto com o objetivo de verificar as respostas do sistema|
+| **Pré-condições** | Preencher os campos e-mail, senha, nome e profissão com dados incorretos |
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "fulano@gm@il.com"| 1. Informa que o e-mail é inválido|
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirme a senha com o valor "123"| |
+| 4. Preencher o campo nome com o valor "fulano"| |
+| 5. Preencher o campo profissão com o valor "estudante"| |
+| 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "E-mail inválido" e não realiza o cadastro|
+
+***
+
+## [TC003] – Login Válido 03/10/2017 às 11:55
 
 ### Dados
 | | |
@@ -30,8 +71,9 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+***
 
-## [TC004] – Login Inválido
+## [TC004] – Login Inválido 04/10/2017 às 00:27
 
 ### Dados
 | | |
