@@ -88,3 +88,23 @@
 | 1. Preencher o campo e-mail com "brian.roller@hotmail.com",| |
 | 2. Preencher o campo senha com "321".| |
 | 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
+***
+
+## [TC005] – Função Ajuda 04/10/2017 às 00:56
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve acessar o sistema com sua conta cadastrada, selecionar o link de edição e acionar a função ajuda. |
+| **Pré-condições** | possuir e-mail e senha cadastrados.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Ajuda".| 4. o usuário visualiza instruções de utilização do sistema.|
+***
