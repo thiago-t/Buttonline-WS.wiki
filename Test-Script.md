@@ -27,19 +27,22 @@
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Introduzir e-mail e senha cadastrados.| 1. O usuário deve conseguir acessar o sistema.|
+| 1. Preencher o campo e-mail com o valor"brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 
 ## [TC004] – Login Inválido
 
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** | Ao digitar o e-mail e senha incorretos, o sistema deve mandar uma mensagem dizendo que os dados informados estão incorretos, e o usuário não ingressa no sistema|
-| **Pré-condições** | Inserir e-mail e senha inexatos.|
+| **Descrição** | Ao digitar o e-mail e senha não cadastrados, o sistema deve mandar uma mensagem dizendo "e-mail ou senha estão incorretos", e o usuário não ingressa no sistema|
+| **Pré-condições** | Inserir e-mail e senha não cadastrados.|
 
 ### Procedimento
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Introduzir quaisquer dados incorretos.| 1. O usuário não deve conseguir acesso ao sistema.|
-| 2. Introduzir quaisquer dados incorretos.| 2. O sistema deve retornar uma mensagem de erro.|
+| 1. Preencher o campo email com "thiago@gmail.com",| |
+| 2. Preencher o campo senha com "321".| |
+| 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
