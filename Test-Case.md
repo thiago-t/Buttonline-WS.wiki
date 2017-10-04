@@ -56,7 +56,7 @@
 
 **Description:** Após ingressar no sistema acionar a função ajuda, mostrando as instruções de utilização do sistema.  
 
-**Pre-conditions:** Possuir a função ajuda.
+**Pre-conditions:** Possuir cadastro no sistema.
 
 **Post-conditions**: Mostrar instruções de utilização do sistema.
 
