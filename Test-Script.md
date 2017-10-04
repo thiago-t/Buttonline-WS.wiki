@@ -27,7 +27,7 @@
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Preencher o campo e-mail com o valor"brian.roller@hotmail.com"| |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 
@@ -36,13 +36,13 @@
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** | Ao digitar o e-mail e senha não cadastrados, o sistema deve mandar uma mensagem dizendo "e-mail ou senha estão incorretos", e o usuário não ingressa no sistema|
-| **Pré-condições** | Inserir e-mail e senha não cadastrados.|
+| **Descrição** | Ao digitar o e-mail cadastrado e senha incorreta, o sistema deve mandar uma mensagem dizendo "e-mail ou senha estão incorretos", e o usuário não ingressa no sistema|
+| **Pré-condições** | Inserir e-mail cadastrado e senha incorreta.|
 
 ### Procedimento
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Preencher o campo email com "thiago@gmail.com",| |
+| 1. Preencher o campo email com "brian.roller@hotmail.com",| |
 | 2. Preencher o campo senha com "321".| |
 | 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
