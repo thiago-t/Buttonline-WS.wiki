@@ -14,7 +14,7 @@
 | 2. Descrição da ação executada como passo 2 do teste. | 2. Descrição da verificação para saída esperada do sistema após a execução do procedimento 2. |
 ***
 
-## [TC001_00] – Cadastro Válido 04/10/2017 às 00:13
+## [TC001] – Cadastro Válido 04/10/2017 às 00:13
 
 ### Dados
 | |  |
@@ -33,9 +33,9 @@
 | 5. Preencher o campo profissão com o valor "Tester"| |
 | 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "Seu cadastro foi efetuado com sucesso."|
 | 7. Pressionar o botão "OK"| 7. O usuário ingressa no sistema e recebe a mensagem "Olá Thiago".|
-***
 
-## [TC002_00] – Cadastro Inválido 04/10/2017 às 00:38
+
+## [TC002] – Cadastro Inválido 04/10/2017 às 00:38
 
 ### Dados
 | |  |
@@ -54,7 +54,6 @@
 | 5. Preencher o campo profissão com o valor "estudante"| |
 | 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "E-mail inválido" e não realiza o cadastro|
 
-***
 
 ## [TC003] – Login Válido 03/10/2017 às 11:55
 
@@ -71,7 +70,7 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-***
+
 
 ## [TC004] – Login Inválido 04/10/2017 às 00:27
 
@@ -88,7 +87,7 @@
 | 1. Preencher o campo e-mail com "brian.roller@hotmail.com",| |
 | 2. Preencher o campo senha com "321".| |
 | 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
-***
+
 
 ## [TC005] – Função Ajuda 04/10/2017 às 00:56
 
@@ -107,4 +106,105 @@
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 | 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
 | 5. Pressionar o botão "Ajuda".| 4. o usuário visualiza instruções de utilização do sistema.|
-***
+
+
+## [TC006] – Cadastro de e-mail já registrado 05/10/2017 às 17:26
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve tentar se cadastrar com um e-mail já registrado, assim o sistema informa que o e-mail já está em uso.|
+| **Pré-condições** | Inserir e-mail já cadastrado.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirmar senha com o valor "123"| |
+| 4. Preencher o campo nome com o valor "Brian"| |
+| 5. Preencher o campo profissão com o valor "Tester"| |
+| 6. Pressionar o botão "Login"| 6. O sistema deve informar que o e-mail já está registrado.|
+
+
+## [TC007] – Cadastro com senhas distintas 05/10/2017 às 17:34
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve tentar se cadastrar com senhas diferentes, assim o sistema informa que as senhas não conferem.|
+| **Pré-condições** | Inserir senhas diferentes.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "fernandinho@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirmar senha com o valor "456"| |
+| 4. Preencher o campo nome com o valor "Fernando"| |
+| 5. Preencher o campo profissão com o valor "Surfista"| |
+| 6. Pressionar o botão "Login"| 6. O sistema deve informar que as senhas não conferem.|
+
+
+## [TC008] – Cadastro com senhas em branco 05/10/2017 às 17:41
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve tentar se cadastrar sem preencher o campo das senhas, e assim o sistema informa ao usuário que ele deve preencher o campo 'Senha'.|
+| **Pré-condições** | Inserir todos os dados, exceto senhas.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "fernandinho@hotmail.com"| |
+| 2. Deixar o campo da senha vazio| |
+| 3. Deixar o campo de confirmar senha em branco| |
+| 4. Preencher o campo nome com o valor "Fernando"| |
+| 5. Preencher o campo profissão com o valor "Surfista"| |
+| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhuma senha.|
+
+
+## [TC009] – Cadastro com e-mail em branco 05/10/2017 às 17:48
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve tentar se cadastrar sem inserir nenhum e-mail, e assim o sistema informa ao usuário que ele deve preencher o campo 'E-mail'.|
+| **Pré-condições** | Inserir todos os dados, exceto e-mail.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Deixar o campo e-mail sem nenhum valor.| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirmar senha com o valor "123"| |
+| 4. Preencher o campo nome com o valor "Fernando"| |
+| 5. Preencher o campo profissão com o valor "Surfista"| |
+| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhum e-mail.|
+
+
+## [TC010] – Cadastro com nome em branco 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário deve tentar se cadastrar sem inserir o nome, logo o sistema envia uma mensagem informando que o usuário deve inserir seu nome.|
+| **Pré-condições** | Inserir todos os dados, exceto o nome.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "fernandinho@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Preencher o campo confirmar senha com o valor "123"| |
+| 4. Deixar o campo nome sem nenhum valor| |
+| 5. Preencher o campo profissão com o valor "Surfista"| |
+| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
+
+
