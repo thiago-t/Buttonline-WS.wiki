@@ -62,4 +62,58 @@
 
 **Data required:** e-mail e senha cadastrados
 
+
+### [006] - [Cadastro de e-mail já registrado]: 05/10/2017 às 16:44
+
+**Description:** Preencher com um E-mail já registrado, senha, nome e profissão corretamente, a fim de realizar um novo cadastro.
+
+**Pre-conditions:** Possuir um e-mail cadastrado no sistema.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que o e-mail já está registrado.
+
+**Data required:** E-mail cadastrado.
+
+
+### [007] - [Cadastro com senhas distintas]: 05/10/2017 às 16:53
+
+**Description:** Preencher o E-mail, senha, nome e profissão corretamente, na tentativa de realizar um novo cadastro.
+
+**Pre-conditions:** Inserir senhas diferentes.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas não conferem.
+
+**Data required:** Senhas desiguais.
+
+
+### [008] - [Cadastro com senhas em branco]: 05/10/2017 às 16:58
+
+**Description:** Preencher apenas E-mail, nome e profissão corretamente, deixando de fora as senhas
+
+**Pre-conditions:** Inserir E-mail, nome e profissão.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas são obrigatórias.
+
+**Data required:** Senhas em branco.
+
+
+### [009] - [Cadastro com senhas em branco]: 05/10/2017 às 17:00
+
+**Description:** Preencher apenas E-mail, nome e profissão corretamente, deixando de fora as senhas.
+
+**Pre-conditions:** Inserir E-mail, nome e profissão.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas são obrigatórias.
+
+**Data required:** Senhas em branco.
+
+### [010] - [Cadastro com e-mail em branco]: 05/10/2017 às 17:04
+
+**Description:** Preencher apenas senha, nome e profissão corretamente, deixando de fora o e-mail.
+
+**Pre-conditions:** Inserir senha, nome e profissão.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que o e-mail é obrigatório.
+
+**Data required:** E-mail em branco.
+
  
