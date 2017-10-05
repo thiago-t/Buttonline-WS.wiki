@@ -85,28 +85,17 @@
 **Data required:** Senhas desiguais.
 
 
-### [008] - [Cadastro com senhas em branco]: 05/10/2017 às 16:58
-
-**Description:** Preencher apenas E-mail, nome e profissão corretamente, deixando de fora as senhas
-
-**Pre-conditions:** Inserir E-mail, nome e profissão.
-
-**Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas são obrigatórias.
-
-**Data required:** Senhas em branco.
-
-
-### [009] - [Cadastro com senhas em branco]: 05/10/2017 às 17:00
+### [008] - [Cadastro com senhas em branco]: 05/10/2017 às 17:59
 
 **Description:** Preencher apenas E-mail, nome e profissão corretamente, deixando de fora as senhas.
 
-**Pre-conditions:** Inserir E-mail, nome e profissão.
+**Pre-conditions:** Inserir e-mail, nome e profissão.
 
 **Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas são obrigatórias.
 
 **Data required:** Senhas em branco.
 
-### [010] - [Cadastro com e-mail em branco]: 05/10/2017 às 17:04
+### [009] - [Cadastro com e-mail em branco]: 05/10/2017 às 17:04
 
 **Description:** Preencher apenas senha, nome e profissão corretamente, deixando de fora o e-mail.
 
@@ -115,5 +104,16 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que o e-mail é obrigatório.
 
 **Data required:** E-mail em branco.
+
+
+### [010] - [Cadastro com nome em branco]: 05/10/2017 às 17:11
+
+**Description:** Preencher apenas e-mail, senha e profissão corretamente, deixando o nome em branco.
+
+**Pre-conditions:** Inserir e-mail, senha e profissão.
+
+**Post-conditions**: O sistema deve mandar uma mensagem informando que o nome é obrigatório.
+
+**Data required:** Nome em branco.
 
  
