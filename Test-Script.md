@@ -250,3 +250,93 @@
 | 8. Inserir no campo quantidade, inserir o valor "6".| |
 | 9. Pressionar o botão "Imprimir".| 9. gera um documento de impressão.|
 ***
+
+## [TC013] – [Impressão com quantidade negativa] 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |Verifica se o usuário ao inserir valor negativo no campo quantidade de impressão, recebe mensagem de "Quantidade Inválida"|
+| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Inserir no campo quantidade, inserir o valor "-23".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+***
+
+## [TC014] – [Impressão com quantidade nula] 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |Verifica se o usuário ao inserir valor nulo no campo quantidade de impressão, recebe mensagem de "Quantidade Inválida"|
+| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Inserir no campo quantidade, inserir o valor "0".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+***
+
+## [TC015] – [Impressão com tamanho A6] 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
+| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Selecionar o tamanho de papel "A6".| |
+| 9. Inserir no campo quantidade, inserir o valor "6".| |
+| 10. Pressionar o botão "Imprimir".| 10. gera um documento de impressão.|
+***
+
+## [TC016] – [Alterar idioma] 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
+| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o menu pop-up "Português".| 7. abre uma lista com opções "Português", "English", "Espanol".|
+| 8. Selecionar a opção "English".| 8. A página do sistema altera para o idioma Inglês. |
+***
