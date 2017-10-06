@@ -270,7 +270,7 @@
 | 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
 | 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 | 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
-| 8. Inserir no campo quantidade, inserir o valor "-23".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+| 8. Inserir no campo quantidade o valor "-23".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
 ## [TC014] – [Impressão com quantidade nula] 05/10/2017 às 18:00
@@ -292,7 +292,7 @@
 | 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
 | 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 | 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
-| 8. Inserir no campo quantidade, inserir o valor "0".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+| 8. Inserir no campo quantidade o valor "0".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
 ## [TC015] – [Impressão com tamanho A6] 05/10/2017 às 18:00
@@ -315,7 +315,7 @@
 | 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 | 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
 | 8. Selecionar o tamanho de papel "A6".| |
-| 9. Inserir no campo quantidade, inserir o valor "6".| |
+| 9. Inserir no campo quantidade o valor "6".| |
 | 10. Pressionar o botão "Imprimir".| 10. gera um documento de impressão.|
 ***
 
