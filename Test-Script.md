@@ -108,7 +108,7 @@
 | 5. Pressionar o botão "Ajuda".| 5. o usuário visualiza instruções de utilização do sistema.|
 ***
 
-## [TC006] – [Cadastro de e-mail já registrado] 05/10/2017 às 17:26
+## [TC006] – [Cadastro de e-mail já registrado] 06/10/2017 às 08:15
 
 ### Dados
 | | |
@@ -128,7 +128,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve informar que o e-mail já está registrado.|
 ***
 
-## [TC007] – [Cadastro com senhas distintas] 05/10/2017 às 17:34
+## [TC007] – [Cadastro com senhas distintas] 06/10/2017 às 08:20
 
 ### Dados
 | | |
@@ -148,7 +148,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve informar que as senhas não conferem.|
 ***
 
-## [TC008] – [Cadastro com senhas em branco] 05/10/2017 às 17:41
+## [TC008] – [Cadastro com senhas em branco] 06/10/2017 às 08:29
 
 ### Dados
 | | |
@@ -168,7 +168,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhuma senha.|
 ***
 
-## [TC009] – [Cadastro com e-mail em branco] 05/10/2017 às 17:48
+## [TC009] – [Cadastro com e-mail em branco] 06/10/2017 às 08:38
 
 ### Dados
 | | |
@@ -188,7 +188,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhum e-mail.|
 ***
 
-## [TC010] – [Cadastro com nome em branco] 05/10/2017 às 18:00
+## [TC010] – [Cadastro com nome em branco] 06/10/2017 às 08:45
 
 ### Dados
 | | |
@@ -208,7 +208,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
 ***
 
-## [TC011] – [Função novo button] 05/10/2017 às 18:00
+## [TC011] – [Função novo button] 06/10/2017 às 09:01
 
 ### Dados
 | | |
@@ -228,7 +228,7 @@
 | 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 ***
 
-## [TC012] – [Impressão com quantidade positiva] 05/10/2017 às 18:00
+## [TC012] – [Impressão com quantidade positiva] 06/10/2017 às 09:12
 
 ### Dados
 | | |
@@ -251,7 +251,7 @@
 | 9. Pressionar o botão "Imprimir".| 9. gera um documento de impressão.|
 ***
 
-## [TC013] – [Impressão com quantidade negativa] 05/10/2017 às 18:00
+## [TC013] – [Impressão com quantidade negativa] 06/10/2017 às 09:23
 
 ### Dados
 | | |
@@ -273,7 +273,7 @@
 | 8. Inserir no campo quantidade o valor "-23".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
-## [TC014] – [Impressão com quantidade nula] 05/10/2017 às 18:00
+## [TC014] – [Impressão com quantidade nula] 06/10/2017 às 09:30
 
 ### Dados
 | | |
@@ -295,7 +295,7 @@
 | 8. Inserir no campo quantidade o valor "0".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
-## [TC015] – [Impressão com tamanho A6] 05/10/2017 às 18:00
+## [TC015] – [Impressão com tamanho A6] 06/10/2017 às 09:40
 
 ### Dados
 | | |
@@ -319,7 +319,7 @@
 | 10. Pressionar o botão "Imprimir".| 10. gera um documento de impressão.|
 ***
 
-## [TC016] – [Alterar idioma] 05/10/2017 às 18:00
+## [TC016] – [Alterar idioma] 06/10/2017 às 09:49
 
 ### Dados
 | | |
@@ -341,7 +341,7 @@
 | 8. Selecionar a opção "English".| 8. A página do sistema altera para o idioma Inglês. |
 ***
 
-## [TC017] – [Inserir Imagem] 05/10/2017 às 18:00
+## [TC017] – [Inserir Imagem] 06/10/2017 às 10:14
 
 ### Dados
 | | |
