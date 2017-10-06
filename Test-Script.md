@@ -1,4 +1,4 @@
-## [TC000_00] – Título do Caso de Teste
+## [TC000_00] – [Título do Caso de Teste]
 
 ### Dados
 | |  |
@@ -14,7 +14,7 @@
 | 2. Descrição da ação executada como passo 2 do teste. | 2. Descrição da verificação para saída esperada do sistema após a execução do procedimento 2. |
 ***
 
-## [TC001] – Cadastro Válido 04/10/2017 às 00:13
+## [TC001] – [Cadastro Válido] 04/10/2017 às 00:13
 
 ### Dados
 | |  |
@@ -33,9 +33,9 @@
 | 5. Preencher o campo profissão com o valor "Tester"| |
 | 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "Seu cadastro foi efetuado com sucesso."|
 | 7. Pressionar o botão "OK"| 7. O usuário ingressa no sistema e recebe a mensagem "Olá Thiago".|
+***
 
-
-## [TC002] – Cadastro Inválido 04/10/2017 às 00:38
+## [TC002] – [Cadastro Inválido] 04/10/2017 às 00:38
 
 ### Dados
 | |  |
@@ -53,9 +53,9 @@
 | 4. Preencher o campo nome com o valor "fulano"| |
 | 5. Preencher o campo profissão com o valor "estudante"| |
 | 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "E-mail inválido" e não realiza o cadastro|
+***
 
-
-## [TC003] – Login Válido 03/10/2017 às 11:55
+## [TC003] – [Login Válido] 03/10/2017 às 11:55
 
 ### Dados
 | | |
@@ -70,9 +70,9 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+***
 
-
-## [TC004] – Login Inválido 04/10/2017 às 00:27
+## [TC004] – [Login Inválido] 04/10/2017 às 00:27
 
 ### Dados
 | | |
@@ -86,10 +86,10 @@
 | --- |--- |
 | 1. Preencher o campo e-mail com "brian.roller@hotmail.com",| |
 | 2. Preencher o campo senha com "321".| |
-| 3. Pressionar o botão "login".| 2. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
+| 3. Pressionar o botão "login".| 3. O sistema deve retornar uma mensagem informando que "e-mail ou senha estão incorretos" e não deve acessar o sistema.|
+***
 
-
-## [TC005] – Função Ajuda 04/10/2017 às 00:56
+## [TC005] – [Função Ajuda] 04/10/2017 às 00:56
 
 ### Dados
 | | |
@@ -105,10 +105,10 @@
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 | 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Ajuda".| 4. o usuário visualiza instruções de utilização do sistema.|
+| 5. Pressionar o botão "Ajuda".| 5. o usuário visualiza instruções de utilização do sistema.|
+***
 
-
-## [TC006] – Cadastro de e-mail já registrado 05/10/2017 às 17:26
+## [TC006] – [Cadastro de e-mail já registrado] 05/10/2017 às 17:26
 
 ### Dados
 | | |
@@ -126,9 +126,9 @@
 | 4. Preencher o campo nome com o valor "Brian"| |
 | 5. Preencher o campo profissão com o valor "Tester"| |
 | 6. Pressionar o botão "Login"| 6. O sistema deve informar que o e-mail já está registrado.|
+***
 
-
-## [TC007] – Cadastro com senhas distintas 05/10/2017 às 17:34
+## [TC007] – [Cadastro com senhas distintas] 05/10/2017 às 17:34
 
 ### Dados
 | | |
@@ -146,9 +146,9 @@
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
 | 6. Pressionar o botão "Login"| 6. O sistema deve informar que as senhas não conferem.|
+***
 
-
-## [TC008] – Cadastro com senhas em branco 05/10/2017 às 17:41
+## [TC008] – [Cadastro com senhas em branco] 05/10/2017 às 17:41
 
 ### Dados
 | | |
@@ -166,9 +166,9 @@
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhuma senha.|
+***
 
-
-## [TC009] – Cadastro com e-mail em branco 05/10/2017 às 17:48
+## [TC009] – [Cadastro com e-mail em branco] 05/10/2017 às 17:48
 
 ### Dados
 | | |
@@ -186,9 +186,9 @@
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhum e-mail.|
+***
 
-
-## [TC010] – Cadastro com nome em branco 05/10/2017 às 18:00
+## [TC010] – [Cadastro com nome em branco] 05/10/2017 às 18:00
 
 ### Dados
 | | |
@@ -208,7 +208,7 @@
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
 ***
 
-## [TC011] – Função novo button 05/10/2017 às 18:00
+## [TC011] – [Função novo button] 05/10/2017 às 18:00
 
 ### Dados
 | | |
@@ -224,11 +224,11 @@
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 | 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 4. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 ***
 
-## [TC012] – Impressão com quantidade positiva 05/10/2017 às 18:00
+## [TC012] – [Impressão com quantidade positiva] 05/10/2017 às 18:00
 
 ### Dados
 | | |
@@ -244,9 +244,9 @@
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
 | 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 4. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Imprimir".| 4. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
 | 8. Inserir no campo quantidade, inserir o valor "6".| |
-| 7. Pressionar o botão "Imprimir".| 4. gera um documento de impressão.|
+| 9. Pressionar o botão "Imprimir".| 9. gera um documento de impressão.|
 ***
