@@ -116,4 +116,14 @@
 
 **Data required:** Nome em branco.
 
+### [011] - [Função criar button]: 05/10/2017 às 17:11
+
+**Description:** Após ingressar no sistema acionar a função "Novo Button", sendo direcionado para a tela de edição. 
+
+**Pre-conditions:** ter acesso ao sistema.
+
+**Post-conditions**: O usuário é direcionado para tela de edição.
+
+**Data required:** usuário e senha cadastrados.
+
  
