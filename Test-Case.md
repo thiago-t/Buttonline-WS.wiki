@@ -128,5 +128,69 @@
 **Post-conditions**: O usuário é direcionado para tela de edição.
 
 **Data required:** usuário e senha cadastrados.
+***
 
+### [012] - [Impressão com quantidade positiva]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, inserir valores positivos na quantidade de impressão e imprimir, gerando o documento de impressão. 
+
+**Pre-conditions:** ter acesso ao sistema e ter criado um button.
+
+**Post-conditions**: é gerado um documento de impressão.
+
+**Data required:** usuário e senha cadastrados.
+***
+
+### [013] - [Impressão com quantidade negativa]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, inserir valor negativo na quantidade de impressão, gerando uma mensagem que "Quantidade é inválida"
+**Pre-conditions:** ter acesso ao sistema e ter criado um button.
+
+**Post-conditions**: não gera um documento para impressão
+
+**Data required:** usuário e senha cadastrados.
+***
+
+### [014] - [Impressão com quantidade nula]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, inserir valor nulo na quantidade de impressão, gerando uma mensagem que "Quantidade é inválida"
+**Pre-conditions:** ter acesso ao sistema e ter criado um button.
+
+**Post-conditions**: não gera um documento para impressão
+
+**Data required:** usuário e senha cadastrados.
+***
+
+### [015] - [Impressão com tamanho A6]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, selecionar A6 para o tamanho da folha e imprimir, gerando o documento de impressão. 
+
+**Pre-conditions:** ter acesso ao sistema e ter criado um button.
+
+**Post-conditions**: é gerado um documento de impressão.
+
+**Data required:** usuário e senha cadastrados.
+***
+
+### [016] - [Alterar idioma]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, alterar idioma do sistema, alterando o idioma do sistema. 
+
+**Pre-conditions:** ter acesso ao sistema e ter criado um button.
+
+**Post-conditions**: Idioma do sistema é alterado.
+
+**Data required:** usuário e senha cadastrados.
+***
+
+### [017] - [Inserir imagem]: 05/10/2017 às 17:11
+
+**Description:** Na tela de edição de button, realizar o upload de uma imagem do computador, adicionando uma imagem ao button. 
+
+**Pre-conditions:** ter acesso ao sistema, ter criado um button e possuir uma imagem no computador.
+
+**Post-conditions**: É adicionado a imagem ao button criado.
+
+**Data required:** usuário e senha cadastrado e um arquivo de imagem no computador.
+*** 
  
