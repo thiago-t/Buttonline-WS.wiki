@@ -64,7 +64,7 @@
 **Data required:** e-mail e senha cadastrados
 ***
 
-### [006] - [Cadastro de e-mail já registrado]: 05/10/2017 às 16:44
+### [006] - [Cadastro de e-mail já registrado]: 06/10/2017 às 02:01
 
 **Description:** Preencher com um E-mail já registrado, senha, nome e profissão corretamente, a fim de realizar um novo cadastro.
 
@@ -75,7 +75,7 @@
 **Data required:** E-mail cadastrado.
 ***
 
-### [007] - [Cadastro com senhas distintas]: 05/10/2017 às 16:53
+### [007] - [Cadastro com senhas distintas]: 06/10/2017 às 02:11
 
 **Description:** Preencher o E-mail, senha, nome e profissão corretamente, na tentativa de realizar um novo cadastro.
 
@@ -86,7 +86,7 @@
 **Data required:** Senhas desiguais.
 ***
 
-### [008] - [Cadastro com senhas em branco]: 05/10/2017 às 17:59
+### [008] - [Cadastro com senhas em branco]: 06/10/2017 às 02:17
 
 **Description:** Preencher apenas E-mail, nome e profissão corretamente, deixando de fora as senhas.
 
@@ -97,7 +97,7 @@
 **Data required:** Senhas em branco.
 ***
 
-### [009] - [Cadastro com e-mail em branco]: 05/10/2017 às 17:04
+### [009] - [Cadastro com e-mail em branco]: 06/10/2017 às 02:24
 
 **Description:** Preencher apenas senha, nome e profissão corretamente, deixando de fora o e-mail.
 
@@ -108,7 +108,7 @@
 **Data required:** E-mail em branco.
 ***
 
-### [010] - [Cadastro com nome em branco]: 05/10/2017 às 17:11
+### [010] - [Cadastro com nome em branco]: 06/10/2017 às 02:36
 
 **Description:** Preencher apenas e-mail, senha e profissão corretamente, deixando o nome em branco.
 
@@ -119,7 +119,7 @@
 **Data required:** Nome em branco.
 ***
 
-### [011] - [Função criar button]: 05/10/2017 às 17:11
+### [011] - [Função criar button]: 06/10/2017 às 02:41
 
 **Description:** Após ingressar no sistema acionar a função "Novo Button", sendo direcionado para a tela de edição. 
 
@@ -130,7 +130,7 @@
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [012] - [Impressão com quantidade positiva]: 05/10/2017 às 17:11
+### [012] - [Impressão com quantidade positiva]: 06/10/2017 às 02:52
 
 **Description:** Na tela de edição de button, inserir valores positivos na quantidade de impressão e imprimir, gerando o documento de impressão. 
 
@@ -141,17 +141,17 @@
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [013] - [Impressão com quantidade negativa]: 05/10/2017 às 17:11
+### [013] - [Impressão com quantidade negativa]: 06/10/2017 às 03:00
 
 **Description:** Na tela de edição de button, inserir valor negativo na quantidade de impressão, gerando uma mensagem que "Quantidade é inválida"
 **Pre-conditions:** ter acesso ao sistema e ter criado um button.
 
-**Post-conditions**: não gera um documento para impressão
+**Post-conditions**: não gera um documento para impressão.
 
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [014] - [Impressão com quantidade nula]: 05/10/2017 às 17:11
+### [014] - [Impressão com quantidade nula]: 06/10/2017 às 03:06
 
 **Description:** Na tela de edição de button, inserir valor nulo na quantidade de impressão, gerando uma mensagem que "Quantidade é inválida"
 **Pre-conditions:** ter acesso ao sistema e ter criado um button.
@@ -161,7 +161,7 @@
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [015] - [Impressão com tamanho A6]: 05/10/2017 às 17:11
+### [015] - [Impressão com tamanho A6]: 06/10/2017 às 03:12
 
 **Description:** Na tela de edição de button, selecionar A6 para o tamanho da folha e imprimir, gerando o documento de impressão. 
 
@@ -172,7 +172,7 @@
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [016] - [Alterar idioma]: 05/10/2017 às 17:11
+### [016] - [Alterar idioma]: 06/10/2017 às 03:19
 
 **Description:** Na tela de edição de button, alterar idioma do sistema, alterando o idioma do sistema. 
 
@@ -183,7 +183,7 @@
 **Data required:** usuário e senha cadastrados.
 ***
 
-### [017] - [Inserir imagem]: 05/10/2017 às 17:11
+### [017] - [Inserir imagem]: 06/10/2017 às 03:26
 
 **Description:** Na tela de edição de button, realizar o upload de uma imagem do computador, adicionando uma imagem ao button. 
 
