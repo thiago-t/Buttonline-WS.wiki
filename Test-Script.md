@@ -340,3 +340,30 @@
 | 7. Pressionar o menu pop-up "Português".| 7. abre uma lista com opções "Português", "English", "Espanol".|
 | 8. Selecionar a opção "English".| 8. A página do sistema altera para o idioma Inglês. |
 ***
+
+## [TC017] – [Inserir Imagem] 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |Verifica se o usuário pode inserir uma imagem do computador em um button.|
+| **Pré-condições** | possuir e-mail e senha cadastrados e arquivo de imagem no computador.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Adicionar imagem".| 7. abre uma lista com opções "Buscar na web", "Seu computador", "Galeria".|
+| 8. Selecionar a opção "Seu computador".| 8. abre uma janela para selecionar arquivo.|
+| 9. Pressionar o botão "Selecionar arquivo".| 9. abre uma janela  do windows para  procurar o arquivo.|
+| 10. Selecione a imagem e clique em abrir.|10. o usuário visualiza a imagem selecionada |
+|11. Pressionar o botão "Inserir Imagem".|11. a imagem é inserida dentro do button .|
+***
+
+
