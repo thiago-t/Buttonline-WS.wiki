@@ -24,3 +24,4 @@ Como um [ATOR] eu quero/preciso de/devo/gostaria de [AÇÃO] para [FUNCIONALIDAD
 ## Tela de edição
 
 * Sendo um usuário estrangeiro, quero mudar o idioma do sistema para a minha linguagem.
+* Sendo um usuário, quero escolher a quantidade de impressão e tamanho da folha para imprimir meus buttons
