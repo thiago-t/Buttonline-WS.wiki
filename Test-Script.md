@@ -228,13 +228,13 @@
 | 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 ***
 
-## [TC012] – Função novo button 05/10/2017 às 18:00
+## [TC012] – Impressão com quantidade positiva 05/10/2017 às 18:00
 
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** |O usuário pressiona a função "Novo Button escolhe o tamanho do button e é direcionado para a tela de edição|
-| **Pré-condições** | possuir e-mail e senha cadastrados.|
+| **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
+| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -246,4 +246,7 @@
 | 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
 | 5. Pressionar o botão "Novo Button".| 4. o usuário visualiza tamanhos de buttons.|
 | 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 4. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Inserir no campo quantidade, inserir o valor "6".| |
+| 7. Pressionar o botão "Imprimir".| 4. gera um documento de impressão.|
 ***
