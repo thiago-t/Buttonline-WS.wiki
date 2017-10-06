@@ -18,6 +18,7 @@
 **Post-conditions**: Usuário deve ser capaz de logar no sistema.
 
 **Data required:** e-mail, senha, nome, profissão.
+***
 
 ### [002] - [Cadastro Inválido]: 30/09/2017 às 17:25
 
@@ -39,7 +40,7 @@
 **Post-conditions**: Usuário ingressa no sistema.
 
 **Data required:** e-mail e senha cadastrados.
-
+***
 
 ### [004] - [Login Inválido]: 30/09/2017 às 17:40
 
@@ -50,7 +51,7 @@
 **Post-conditions**: Usuário não ingressa no sistema.
 
 **Data required:** e-mail cadastrado e senha incorreta.
-
+***
 
 ### [005] - [Função Ajuda]: 30/09/2017 às 17:50
 
@@ -61,7 +62,7 @@
 **Post-conditions**: Mostrar instruções de utilização do sistema.
 
 **Data required:** e-mail e senha cadastrados
-
+***
 
 ### [006] - [Cadastro de e-mail já registrado]: 05/10/2017 às 16:44
 
@@ -72,7 +73,7 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que o e-mail já está registrado.
 
 **Data required:** E-mail cadastrado.
-
+***
 
 ### [007] - [Cadastro com senhas distintas]: 05/10/2017 às 16:53
 
@@ -83,7 +84,7 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas não conferem.
 
 **Data required:** Senhas desiguais.
-
+***
 
 ### [008] - [Cadastro com senhas em branco]: 05/10/2017 às 17:59
 
@@ -94,6 +95,7 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que as senhas são obrigatórias.
 
 **Data required:** Senhas em branco.
+***
 
 ### [009] - [Cadastro com e-mail em branco]: 05/10/2017 às 17:04
 
@@ -104,7 +106,7 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que o e-mail é obrigatório.
 
 **Data required:** E-mail em branco.
-
+***
 
 ### [010] - [Cadastro com nome em branco]: 05/10/2017 às 17:11
 
@@ -115,6 +117,7 @@
 **Post-conditions**: O sistema deve mandar uma mensagem informando que o nome é obrigatório.
 
 **Data required:** Nome em branco.
+***
 
 ### [011] - [Função criar button]: 05/10/2017 às 17:11
 
