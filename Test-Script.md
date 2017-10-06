@@ -77,7 +77,7 @@
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** | Ao digitar o e-mail cadastrado e senha incorreta, o sistema deve mandar uma mensagem dizendo "e-mail ou senha estão incorretos", e o usuário não ingressa no sistema|
+| **Descrição** | Ao digitar o e-mail cadastrado e senha incorreta, o sistema deve mostrar uma mensagem dizendo "e-mail ou senha estão incorretos", e o usuário não ingressa no sistema|
 | **Pré-condições** | Inserir e-mail cadastrado e senha incorreta.|
 
 ### Procedimento
@@ -206,5 +206,44 @@
 | 4. Deixar o campo nome sem nenhum valor| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
 | 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
+***
 
+## [TC011] – Função novo button 05/10/2017 às 18:00
 
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário pressiona a função "Novo Button escolhe o tamanho do button e é direcionado para a tela de edição|
+| **Pré-condições** | possuir e-mail e senha cadastrados.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 4. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+***
+
+## [TC012] – Função novo button 05/10/2017 às 18:00
+
+### Dados
+| | |
+| --- |--- |
+| **Descrição** |O usuário pressiona a função "Novo Button escolhe o tamanho do button e é direcionado para a tela de edição|
+| **Pré-condições** | possuir e-mail e senha cadastrados.|
+
+### Procedimento
+
+| Procedimento | Verificação |
+| --- |--- |
+| 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
+| 2. Preencher o campo senha com o valor "123"| |
+| 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 4. o usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 4. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+***
