@@ -50,8 +50,8 @@
 | 1. Preencher o campo e-mail com o valor "fulano@gm@il.com"| 1. Informa que o e-mail é inválido|
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Preencher o campo confirme a senha com o valor "123"| |
-| 4. Preencher o campo nome com o valor "fulano"| |
-| 5. Preencher o campo profissão com o valor "estudante"| |
+| 4. Preencher o campo nome com o valor "Fulano"| |
+| 5. Preencher o campo profissão com o valor "Estudante"| |
 | 6. Pressionar o botão "Enviar"| 6. O usuário recebe a mensagem "E-mail inválido" e não realiza o cadastro|
 ***
 
@@ -125,7 +125,7 @@
 | 3. Preencher o campo confirmar senha com o valor "123"| |
 | 4. Preencher o campo nome com o valor "Brian"| |
 | 5. Preencher o campo profissão com o valor "Tester"| |
-| 6. Pressionar o botão "Login"| 6. O sistema deve informar que o e-mail já está registrado.|
+| 6. Pressionar o botão "Enviar"| 6. O sistema deve informar que o e-mail já está registrado.|
 ***
 
 ## [TC007] – [Cadastro com senhas distintas] 06/10/2017 às 08:20
@@ -145,7 +145,7 @@
 | 3. Preencher o campo confirmar senha com o valor "456"| |
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
-| 6. Pressionar o botão "Login"| 6. O sistema deve informar que as senhas não conferem.|
+| 6. Pressionar o botão "Enviar"| 6. O sistema deve informar que as senhas não conferem.|
 ***
 
 ## [TC008] – [Cadastro com senhas em branco] 06/10/2017 às 08:29
@@ -165,7 +165,7 @@
 | 3. Deixar o campo de confirmar senha em branco| |
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
-| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhuma senha.|
+| 6. Pressionar o botão "Enviar"| 6. O sistema deve avisar que o usuário não informou nenhuma senha.|
 ***
 
 ## [TC009] – [Cadastro com e-mail em branco] 06/10/2017 às 08:38
@@ -185,7 +185,7 @@
 | 3. Preencher o campo confirmar senha com o valor "123"| |
 | 4. Preencher o campo nome com o valor "Fernando"| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
-| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou nenhum e-mail.|
+| 6. Pressionar o botão "Enviar"| 6. O sistema deve avisar que o usuário não informou nenhum e-mail.|
 ***
 
 ## [TC010] – [Cadastro com nome em branco] 06/10/2017 às 08:45
@@ -205,7 +205,7 @@
 | 3. Preencher o campo confirmar senha com o valor "123"| |
 | 4. Deixar o campo nome sem nenhum valor| |
 | 5. Preencher o campo profissão com o valor "Surfista"| |
-| 6. Pressionar o botão "Login"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
+| 6. Pressionar o botão "Enviar"| 6. O sistema deve avisar que o usuário não informou o seu nome.|
 ***
 
 ## [TC011] – [Função novo button] 06/10/2017 às 09:01
@@ -213,8 +213,8 @@
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** |O usuário pressiona a função "Novo Button escolhe o tamanho do button e é direcionado para a tela de edição|
-| **Pré-condições** | possuir e-mail e senha cadastrados.|
+| **Descrição** |O usuário pressiona a função "Novo Button" escolhe o tamanho do button e é direcionado para a tela de edição|
+| **Pré-condições** | Possuir e-mail e senha cadastrados.|
 
 ### Procedimento
 
@@ -223,9 +223,9 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
 ***
 
 ## [TC012] – [Impressão com quantidade positiva] 06/10/2017 às 09:12
@@ -234,7 +234,7 @@
 | | |
 | --- |--- |
 | **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
-| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -243,12 +243,12 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. Abre uma tela contendo tamanhos de papel, quantidade de impressão.|
 | 8. Inserir no campo quantidade, inserir o valor "6".| |
-| 9. Pressionar o botão "Imprimir".| 9. gera um documento de impressão.|
+| 9. Pressionar o botão "Imprimir".| 9. Gera um documento de impressão.|
 ***
 
 ## [TC013] – [Impressão com quantidade negativa] 06/10/2017 às 09:23
@@ -257,7 +257,7 @@
 | | |
 | --- |--- |
 | **Descrição** |Verifica se o usuário ao inserir valor negativo no campo quantidade de impressão, recebe mensagem de "Quantidade Inválida"|
-| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -266,11 +266,11 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
-| 8. Inserir no campo quantidade o valor "-23".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. Abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Inserir no campo quantidade o valor "-23".| 8. O sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
 ## [TC014] – [Impressão com quantidade nula] 06/10/2017 às 09:30
@@ -279,7 +279,7 @@
 | | |
 | --- |--- |
 | **Descrição** |Verifica se o usuário ao inserir valor nulo no campo quantidade de impressão, recebe mensagem de "Quantidade Inválida"|
-| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -288,11 +288,11 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
-| 8. Inserir no campo quantidade o valor "0".| o sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. Abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 8. Inserir no campo quantidade o valor "0".| 8. O sistema deve informar "Quantidade Inválida", impossibilitando a impressão|
 ***
 
 ## [TC015] – [Impressão com tamanho A6] 06/10/2017 às 09:40
@@ -300,8 +300,8 @@
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
-| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+| **Descrição** |Verifica se o usuário consegue obter o documento de impressão no tamanho A6|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -310,13 +310,13 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Imprimir".| 7. abre uma tela contendo tamanhos de papel, quantidade de impressão.|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Imprimir".| 7. Abre uma tela contendo tamanhos de papel, quantidade de impressão.|
 | 8. Selecionar o tamanho de papel "A6".| |
 | 9. Inserir no campo quantidade o valor "6".| |
-| 10. Pressionar o botão "Imprimir".| 10. gera um documento de impressão.|
+| 10. Pressionar o botão "Imprimir".| 10. O sistema gera um documento de impressão.|
 ***
 
 ## [TC016] – [Alterar idioma] 06/10/2017 às 09:49
@@ -324,8 +324,8 @@
 ### Dados
 | | |
 | --- |--- |
-| **Descrição** |Verifica se o usuário ao imprimir pode informar a quantidade com valores positivos|
-| **Pré-condições** | possuir e-mail e senha cadastrados e button criado.|
+| **Descrição** |Verifica se o usuário consegue alterar o idioma da página.|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e button criado.|
 
 ### Procedimento
 
@@ -334,10 +334,10 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o menu pop-up "Português".| 7. abre uma lista com opções "Português", "English", "Espanol".|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o menu pop-up "Português".| 7. Abre uma lista com opções "Português", "English", "Español".|
 | 8. Selecionar a opção "English".| 8. A página do sistema altera para o idioma Inglês. |
 ***
 
@@ -347,7 +347,7 @@
 | | |
 | --- |--- |
 | **Descrição** |Verifica se o usuário pode inserir uma imagem do computador em um button.|
-| **Pré-condições** | possuir e-mail e senha cadastrados e arquivo de imagem no computador.|
+| **Pré-condições** | Possuir e-mail e senha cadastrados e arquivo de imagem no computador.|
 
 ### Procedimento
 
@@ -356,14 +356,14 @@
 | 1. Preencher o campo e-mail com o valor "brian.roller@hotmail.com"| |
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Pressionar o botão "Login"| 3. O usuário deve acessar o sistema e receber a mensagem "Olá Brian".|
-| 4. Clicar no banner " Experimentar o sistema".| 4. o usuário é direcionado para a tela de Criação.|
-| 5. Pressionar o botão "Novo Button".| 5. o usuário visualiza tamanhos de buttons.|
-| 6. Pressionar o botão "Redondo-45mm".| 6. o usuário é direcionado para tela de edição que contém as ferramentas de edição.|
-| 7. Pressionar o botão "Adicionar imagem".| 7. abre uma lista com opções "Buscar na web", "Seu computador", "Galeria".|
-| 8. Selecionar a opção "Seu computador".| 8. abre uma janela para selecionar arquivo.|
-| 9. Pressionar o botão "Selecionar arquivo".| 9. abre uma janela  do windows para  procurar o arquivo.|
-| 10. Selecione a imagem e clique em abrir.|10. o usuário visualiza a imagem selecionada |
-|11. Pressionar o botão "Inserir Imagem".|11. a imagem é inserida dentro do button .|
+| 4. Clicar no banner " Experimentar o sistema".| 4. O usuário é direcionado para a tela de Criação.|
+| 5. Pressionar o botão "Novo Button".| 5. O usuário visualiza tamanhos de buttons.|
+| 6. Pressionar o botão "Redondo-45mm".| 6. O usuário é direcionado para tela de edição que contém as ferramentas de edição.|
+| 7. Pressionar o botão "Adicionar imagem".| 7. Abre uma lista com opções "Buscar na web", "Seu computador", "Galeria".|
+| 8. Selecionar a opção "Seu computador".| 8. Abre uma janela para selecionar arquivo.|
+| 9. Pressionar o botão "Selecionar arquivo".| 9. Abre uma janela do windows para procurar o arquivo.|
+| 10. Selecione a imagem e clique em abrir.|10. O usuário visualiza a imagem selecionada.|
+|11. Pressionar o botão "Inserir Imagem".|11. A imagem é inserida dentro do button .|
 ***
 
 
