@@ -32,4 +32,4 @@ e criou e executou mais testes.
 * A equipe tem consciência da quantidade de tarefas que pode realizar em uma Sprint. 
 
 **Negativo:** 
-* A equipe criado o relatorio de 
+* A equipe poderia ter criado mais testes automatizados.
