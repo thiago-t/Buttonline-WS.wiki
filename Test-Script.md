@@ -47,7 +47,7 @@
 
 | Procedimento | Verificação |
 | --- |--- |
-| 1. Preencher o campo e-mail com o valor "fulano@gm@il.com"| 1. Informa que o e-mail é inválido|
+| 1. Preencher o campo e-mail com o valor "fulano@gmail,com"| 1. Informa que o e-mail é inválido|
 | 2. Preencher o campo senha com o valor "123"| |
 | 3. Preencher o campo confirme a senha com o valor "123"| |
 | 4. Preencher o campo nome com o valor "Fulano"| |
