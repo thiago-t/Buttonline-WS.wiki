@@ -12,7 +12,7 @@
 
 ### Sprint 2
 
-**Descrição:**Na Sprint 2 a equipe não tinha conhecimento de quantos testes automatizados seriam capazes de realizar em uma sprint, assim não cumprindo com o prazo.
+**Descrição:** Na Sprint 2 a equipe não tinha conhecimento de quantos testes automatizados seriam capazes de realizar em uma sprint, assim não cumprindo com o prazo.
 
 **Positivos:**
 * Os Testes Manuais foram realizados e registrados em tempo hábil.
@@ -24,7 +24,7 @@
 
 ### Sprint 3
 
-**Descrição:**Na Sprint 3 a equipe seguiu com a tarefa de criar testes automatizados que foi inacabada na Sprint anterior,
+**Descrição:** Na Sprint 3 a equipe seguiu com a tarefa de criar testes automatizados que foi inacabada na Sprint anterior,
 e criou e executou mais testes.
 
 **Positivos:**
