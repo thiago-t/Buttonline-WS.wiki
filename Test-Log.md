@@ -1,4 +1,4 @@
-### Test Execution Log
+### Test Manual Log
 
 | Id | Name | Start | End | Elapsed | Status |
 | --- |--- | --- |--- | --- |--- |
@@ -19,3 +19,16 @@
 |015|Impressão com tamanho A6|06/10/17 15:11|06/10/17 15:13| 00:02 | **FAILED**|
 |016|Alterar idioma|06/10/17 15:14|06/10/17 15:17| 00:03 | **PASSED**|
 |017|Inserir imagem|06/10/17 15:18|06/10/17 15:20| 00:02 | **PASSED**|
+
+### Test Automation Log
+
+| Id | Name | Start | End | Elapsed | Status |
+| --- |--- | --- |--- | --- |--- |
+|001|Cadastro Válido| 15/10/17 22:34| 15/10/17 22:35| 00:01 | **PASSED**|
+|002|Cadastro Inválido| 15/10/17 22:36| 15/10/17 22:37| 00:01 |**PASSED**|
+|003|Login Válido| 15/10/17 22:48| 15/10/17 22:49| 00:01 | **PASSED**|
+|004|Login Inválido| 15/10/17 22:49| 15/10/17 22:50| 00:01 |**FAILED**|
+|005|Função Ajuda| 15/10/17 22:51| 15/10/17 22:52| 00:01 | **FAILED**|
+|006|Cadastro de e-mail já registrado| 15/10/17 22:52| 15/10/17 22:53| 00:01 | **PASSED**|
+|012|Impressão com quantidade positiva| 15/10/17 22:53| 15/10/17 22:54| 00:01 | **PASSED**|
+
