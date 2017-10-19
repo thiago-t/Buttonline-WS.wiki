@@ -5,7 +5,7 @@
 **Positivos:**
 * Cumprimos o prazo da Sprint
 
-**Negativo:** 
+**Negativos:** 
 * Incluímos tarefas na sprint já em execução(replanejamento)
 * Alteramos as condições das tarefas na sprint em execução
 
@@ -17,7 +17,7 @@
 **Positivos:**
 * Os Testes Manuais foram executados e registrados em tempo hábil.
 
-**Negativo:** 
+**Negativos:** 
 *Não conseguimos cumprir o prazo da sprint, por não saber quantos teste automatizados conseguiríamos realizar em uma Sprint de 3 dias.
 
 
@@ -30,5 +30,5 @@ e criou e executou mais testes.
 * Cumprimos o prazo da Sprint.
 * A equipe tem consciência da quantidade de tarefas que pode realizar em uma Sprint. 
 
-**Negativo:** 
+**Negativos:** 
 * A equipe poderia ter realizado a organização dos teste automatizados.
