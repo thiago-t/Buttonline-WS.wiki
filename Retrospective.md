@@ -18,17 +18,17 @@
 * Os Testes Manuais foram executados e registrados em tempo hábil.
 
 **Negativos:** 
-*Não conseguimos cumprir o prazo da sprint, por não saber quantos teste automatizados conseguiríamos realizar em uma Sprint de 3 dias.
+*Não conseguimos cumprir o prazo da Sprint, por não saber quantos teste automatizados conseguiríamos criar em uma Sprint de 3 dias.
 
 
 ### Sprint 3
 
-**Descrição:** Na Sprint 3 a equipe seguiu com a tarefa de criar testes automatizados que foi inacabada na Sprint anterior,
-e criou e executou mais testes.
+**Descrição:** A equipe aprendeu a criar, executar e registrar testes com mais eficiência e produtividade. Nessa Sprint 3 a equipe seguiu com a tarefa de criar testes automatizados que foi inacabada na Sprint anterior.
 
 **Positivos:**
 * Cumprimos o prazo da Sprint.
-* A equipe tem consciência da quantidade de tarefas que pode realizar em uma Sprint. 
+* A equipe realizou as tarefas em tempo hábil.
+* A equipe tem consciência da quantidade de testes manuais e automatizados que pode criar, executar e registrar em uma Sprint. 
 
 **Negativos:** 
-* A equipe poderia ter realizado a organização dos teste automatizados.
+* A equipe poderia ter realizado mais tarefas na Sprint.
