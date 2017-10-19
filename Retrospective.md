@@ -1,6 +1,6 @@
 ### Sprint 1
 
-**Descrição:** Na Sprint 1 foi observado pela equipe que precisamos criar todas as tarefas que serão incluídas na próxima sprint antes dela estar em execução, realizar uma sprint planning com mais atenção.
+**Descrição:** Na Sprint 1 a equipe aprendeu que deve definir e criar todas as tarefas que serão incluídas na próxima Sprint antes dela estar em execução, realizar um planejamento com mais atenção.
 
 **Positivos:**
 * Cumprimos o prazo da Sprint
@@ -12,7 +12,7 @@
 
 ### Sprint 2
 
-**Descrição:** Na Sprint 2 a equipe não tinha conhecimento de quantos testes automatizados seriam capazes de realizar em uma sprint, assim não cumprindo com o prazo.
+**Descrição:** Na Sprint 2 a equipe não tinha conhecimento de quantos testes automatizados seriam capazes de realizar em uma sprint, assim não cumprindo com o prazo. A equipe aprendeu a 
 
 **Positivos:**
 * Os Testes Manuais foram realizados e registrados em tempo hábil.
