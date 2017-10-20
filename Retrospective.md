@@ -32,3 +32,17 @@
 
 **Negativos:** 
 * A equipe poderia ter realizado mais tarefas na Sprint.
+
+
+### Sprint 4
+
+**Descrição:** A equipe aprendeu a organizar os testes automatizados com o padrão page object a medida que modificava o código. O teste de integração falhou após adotar o padrão page object, atrasando tarefas na Sprint.
+
+**Positivos:**
+* A equipe conseguiu criar novos testes automatizados
+* A equipe organizou alguns testes com o padrão page object
+
+
+**Negativos:** 
+* A equipe não cumpriu o prazo em determinas tarefas
+* A equipe teve dificuldades para realizar o teste de integração
