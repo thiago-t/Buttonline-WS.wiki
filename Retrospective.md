@@ -46,3 +46,15 @@
 **Negativos:** 
 * A equipe não cumpriu o prazo em determinas tarefas
 * A equipe teve dificuldades para realizar o teste de integração
+
+
+### Sprint 5
+
+**Descrição:** A equipe estudou e aprendeu outro sistema com código fonte aberto para realizar os teste unitários.
+
+**Positivos:**
+* Cumprimos o prazo da Sprint
+* Criamos teste unitário 
+
+**Negativos:** 
+* A equipe não teve acesso ao código fonte do sistema Buttonline
